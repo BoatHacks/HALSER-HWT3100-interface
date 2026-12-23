@@ -15,6 +15,16 @@ All notable changes to this project are documented in this file.
 > hardware beyond this confirmation that the firmware as a whole now
 > works.
 
+## [Unreleased]
+
+### Fixed
+
+- Signal K connection now recovers after the server closes it, for example on a
+  server restart ([SignalK/SensESP#1095](https://github.com/SignalK/SensESP/issues/1095)).
+  SensESP is pinned to upstream commit `49fdb8a` until a release includes the fix.
+- The temporary dependency on the `BoatHacks/SensESP` fork is gone: its
+  `UIButton` fix is part of upstream 3.6.0.
+
 ## [0.5.6] - 2026-08-21
 
 ### Fixed
